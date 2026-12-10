@@ -85,7 +85,7 @@
     "speakeasy": "^2.0.0",
     "ssh2": "^1.17.0",
     "undici": "^8.10.0",
-    "ws": "^8.21.3"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "^6.20.3",
